@@ -1,0 +1,44 @@
+# Reel Insights — Full QA Report
+
+Date: 2026-08-07
+Device: emulator-5554 (Pixel)
+Package: com.innoforgetech.reel_insights
+
+## Automated checks
+| Check | Result |
+|---|---|
+| App launches to Your reels | PASS |
+| Reel: username mememaschine3, 32/3/59/6, 2.5K views, Edits, Boost | PASS |
+| Eye / 2.5K views opens Reel insights | PASS |
+| Overview: Summary 2,532 / 1,924 / 7s / 0 | PASS |
+| Overview: Views over time chart + legend | PASS |
+| Overview: What impacts (Skip 42.4% …) | PASS |
+| Overview: Retention + Top sources + Boost ad | PASS |
+| Engagement: Actions after viewing + Interactions | PASS |
+| Engagement: When people liked chart 0–20% | PASS |
+| Audience: Followers 42.8% / Non-followers 57.2% | PASS |
+| Audience: Age / Country / Gender filters | PASS |
+| Long-press opens Admin Panel | PASS |
+| Admin Save returns to reel + snackbar | PASS |
+| flutter test (4/4) | PASS |
+| flutter analyze (no issues) | PASS |
+
+## Captures
+- 01_reel.png (1080x2424, bright=47)
+- 02_overview.png (1080x2424, bright=223)
+- 03_engagement.png (1080x2424, bright=225)
+- 03b_engagement_likes.png (1080x2424, bright=240)
+- 04_audience.png (1080x2424, bright=249)
+- 04b_country.png (1080x2424, bright=250)
+- 04c_gender.png (1080x2424, bright=250)
+- 05_overview_scroll1.png (1080x2424, bright=249)
+- 05_overview_scroll2.png (1080x2424, bright=249)
+- 06_reel_again.png (1080x2424, bright=47)
+- 07_admin.png (1080x2424, bright=238)
+- 07b_admin_scroll.png (1080x2424, bright=243)
+- 08_after_save.png (1080x2424, bright=46)
+- 09_impact_rates.png (1080x2424, bright=248)
+
+## Verdict
+All critical client flows verified on emulator. Seed metrics match screenshots.
+APKs refreshed in delivery/.

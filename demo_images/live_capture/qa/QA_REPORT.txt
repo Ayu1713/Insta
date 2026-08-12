@@ -1,0 +1,30 @@
+Reel Insights QA Report
+PASS=24 FAIL=3
+
+PASS Reel screen content
+PASS Reel likes count
+PASS Reel shares count
+PASS Reel saves count
+PASS Insights button found
+PASS Overview tab content
+PASS Engagement tab found
+PASS Engagement tab content
+PASS Engagement likes chart
+PASS Audience tab found
+PASS Audience tab content
+PASS Country breakdown
+PASS Gender breakdown
+PASS Overview retention + sources
+PASS Back to reel
+PASS Save button found
+PASS Save closes admin
+PASS flutter test
+PASS flutter analyze
+PASS Capture 01_reel.png (dark)
+PASS Capture 02_overview.png (light)
+PASS Capture 03_engagement.png (light)
+PASS Capture 04_audience.png (light)
+PASS Capture 07_admin.png (light)
+FAIL Overview impact rates: missing=['Skip rate', '42.4%', 'Share rate', 'Like rate', 'What impacts']
+FAIL Admin panel open: missing=['Username', 'Likes', 'Caption']
+FAIL Admin metrics sections: missing=['Likes', 'Comments', 'Reposts', 'Shares', 'Saves']

@@ -1,0 +1,252 @@
+{
+  "username": "mememaschine3",
+  "caption": "😂😂…",
+  "profileImagePath": "asset:assets/images/profile.png",
+  "thumbnailPath": "asset:assets/images/thumbnail.png",
+  "videoPath": "asset:assets/video/sample_reel.mp4",
+  "likes": 32,
+  "comments": 99,
+  "reposts": 3,
+  "shares": 59,
+  "saves": 6,
+  "profileVisits": 3,
+  "follows": 0,
+  "views": 2532,
+  "viewers": 1924,
+  "averageWatchSeconds": 7,
+  "viewsDisplayOverride": "2.5K views",
+  "durationSeconds": 17,
+  "impactRates": [
+    {
+      "key": "skip",
+      "title": "Skip rate",
+      "percent": 42.4,
+      "status": "Higher",
+      "positive": false
+    },
+    {
+      "key": "share",
+      "title": "Share rate",
+      "percent": 3.0,
+      "status": "Higher",
+      "positive": true
+    },
+    {
+      "key": "like",
+      "title": "Like rate",
+      "percent": 1.6,
+      "status": "Higher",
+      "positive": true
+    },
+    {
+      "key": "save",
+      "title": "Save rate",
+      "percent": 0.3,
+      "status": "Higher",
+      "positive": true
+    },
+    {
+      "key": "repost",
+      "title": "Repost rate",
+      "percent": 0.2,
+      "status": "Higher",
+      "positive": true
+    },
+    {
+      "key": "comment",
+      "title": "Comment rate",
+      "percent": 0.0,
+      "status": "Typical",
+      "positive": false
+    }
+  ],
+  "viewSources": [
+    {
+      "label": "Feed",
+      "percent": 49.9
+    },
+    {
+      "label": "Profile",
+      "percent": 28.1
+    },
+    {
+      "label": "Reels tab",
+      "percent": 13.9
+    },
+    {
+      "label": "Stories",
+      "percent": 3.6
+    },
+    {
+      "label": "Explore",
+      "percent": 2.2
+    }
+  ],
+  "followersPercent": 42.8,
+  "nonFollowersPercent": 57.2,
+  "ageBreakdown": [
+    {
+      "label": "13-17",
+      "percent": 2.0
+    },
+    {
+      "label": "18-24",
+      "percent": 16.7
+    },
+    {
+      "label": "25-34",
+      "percent": 38.6
+    },
+    {
+      "label": "35-44",
+      "percent": 23.7
+    },
+    {
+      "label": "45-54",
+      "percent": 10.9
+    },
+    {
+      "label": "55-64",
+      "percent": 6.2
+    },
+    {
+      "label": "65+",
+      "percent": 1.9
+    }
+  ],
+  "countryBreakdown": [
+    {
+      "label": "Germany",
+      "percent": 78.3
+    },
+    {
+      "label": "Austria",
+      "percent": 8.7
+    },
+    {
+      "label": "Switzerland",
+      "percent": 5.9
+    },
+    {
+      "label": "India",
+      "percent": 0.6
+    },
+    {
+      "label": "Morocco",
+      "percent": 0.6
+    }
+  ],
+  "genderBreakdown": [
+    {
+      "label": "Men",
+      "percent": 75.2
+    },
+    {
+      "label": "Women",
+      "percent": 24.8
+    }
+  ],
+  "viewsAll": {
+    "thisReel": [
+      0.0,
+      1200.0,
+      2000.0,
+      2400.0,
+      2532.0
+    ],
+    "typicalReel": [
+      0.0,
+      2500.0,
+      3500.0,
+      4200.0,
+      4800.0
+    ],
+    "dateLabels": [
+      "Jul 31",
+      "Aug 5",
+      "Aug 9"
+    ]
+  },
+  "viewsFollowers": {
+    "thisReel": [
+      0.0,
+      400.0,
+      900.0,
+      1400.0,
+      1800.0
+    ],
+    "typicalReel": [
+      0.0,
+      2000.0,
+      3000.0,
+      3800.0,
+      4000.0
+    ],
+    "dateLabels": [
+      "Jul 31",
+      "Aug 5",
+      "Aug 9"
+    ]
+  },
+  "viewsNonFollowers": {
+    "thisReel": [
+      0.0,
+      500.0,
+      700.0,
+      720.0,
+      750.0
+    ],
+    "typicalReel": [
+      0.0,
+      600.0,
+      900.0,
+      1200.0,
+      1400.0
+    ],
+    "dateLabels": [
+      "Jul 31",
+      "Aug 5",
+      "Aug 9"
+    ]
+  },
+  "retentionCurve": [
+    100.0,
+    85.0,
+    68.0,
+    55.0,
+    48.0,
+    42.0,
+    38.0,
+    34.0,
+    30.0,
+    27.0,
+    24.0,
+    22.0,
+    20.0,
+    17.0,
+    15.0,
+    13.0,
+    11.0,
+    10.0
+  ],
+  "likesTimingCurve": [
+    13.0,
+    16.0,
+    12.0,
+    9.0,
+    7.0,
+    5.0,
+    3.0,
+    2.0,
+    1.0,
+    0.5,
+    4.0,
+    7.0,
+    5.0,
+    3.0,
+    2.5,
+    2.0,
+    2.5,
+    3.0
+  ]
+}

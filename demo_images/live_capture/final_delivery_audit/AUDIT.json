@@ -1,0 +1,97 @@
+[
+  {
+    "name": "Cold start reel",
+    "pass": true,
+    "detail": "bright=87.8"
+  },
+  {
+    "name": "Username seed",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Views CTA",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Likes on reel",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Insights opens",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Summary 2532",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Tabs",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Dark All pill",
+    "pass": true,
+    "detail": "(38, 38, 38)"
+  },
+  {
+    "name": "Engagement content",
+    "pass": false,
+    "detail": ""
+  },
+  {
+    "name": "No Peak footer",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Likes timing",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Audience who viewed",
+    "pass": false,
+    "detail": ""
+  },
+  {
+    "name": "Admin long-press",
+    "pass": false,
+    "detail": "['Your reels', '32', '3', '59', '6', 'mememaschine3', '&#128514;&#128514;\u2026', '20']"
+  },
+  {
+    "name": "Admin username field",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Save returns",
+    "pass": true,
+    "detail": "['Your reels', '32', '3', '59', '6', 'mememaschine3']"
+  },
+  {
+    "name": "Perm declared READ_MEDIA_IMAGES",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Perm declared READ_MEDIA_VIDEO",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Perm declared READ_EXTERNAL_STORAGE",
+    "pass": false,
+    "detail": ""
+  },
+  {
+    "name": "Perm declared INTERNET",
+    "pass": true,
+    "detail": ""
+  }
+]
